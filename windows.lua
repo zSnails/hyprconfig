@@ -19,7 +19,7 @@ hl.window_rule {
     match = {
         class = "(firefox|org.telegram.desktop)"
     },
-    no_screen_share = true
+    no_screen_share = false
 }
 
 hl.window_rule {
@@ -46,14 +46,14 @@ hl.window_rule {
     content = "video"
 }
 
-hl.window_rule {
-    name = "Make selected window bar color consistent with the border color",
-    match = {
-        focus = true
-    },
-    ["hyprbars:bar_color"] = "rgb(ff66aa)",
-    ["hyprbars:title_color"] = "rgb(17151c)",
-}
+-- hl.window_rule {
+--     name = "Make selected window bar color consistent with the border color",
+--     match = {
+--         focus = true
+--     },
+--     ["hyprbars:bar_color"] = "rgb(ff66aa)",
+--     ["hyprbars:title_color"] = "rgb(17151c)",
+-- }
 
 hl.layer_rule {
     name = "swaync-osu-slide",

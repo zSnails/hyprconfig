@@ -28,19 +28,20 @@ hl.env("MOZ_DISABLE_RDD_SANDBOX", "1")
 hl.curve("osu-lazer", { type = "bezier", points = { {0.23, 1}, {0.32, 1} } })
 hl.config({
     plugin = {
-        hyprbars = {
-            bar_height = 26,
-            bar_color = "rgb(24212b)",
-            bar_text_font = "SF Pro Display",
-            bar_text_size = 11,
-            bar_text_weight = "semibold",
-            bar_text_align = "left",
-            bar_padding = 12,
-            bar_part_of_window = true,
-            col = {
-                text = "rgb(8f8a99)"
-            }
-        }
+        -- hyprbars = {
+        --     enabled = false,
+        --     bar_height = 26,
+        --     bar_color = "rgb(24212b)",
+        --     bar_text_font = "SF Pro Display",
+        --     bar_text_size = 11,
+        --     bar_text_weight = "semibold",
+        --     bar_text_align = "left",
+        --     bar_padding = 12,
+        --     bar_part_of_window = true,
+        --     col = {
+        --         text = "rgb(8f8a99)"
+        --     }
+        -- }
     },
     cursor = {
         no_hardware_cursors = false,
@@ -98,6 +99,12 @@ hl.config({
         touchpad = {
             natural_scroll = true,
         }
+    },
+    debug = {
+        disable_logs = true,
+        colored_stdout_logs = true,
+        damage_blink = false,
+        damage_tracking = false,
     }
 })
 
